@@ -1,0 +1,33 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements-dev.txt && pip install -e .
+      - name: Lint
+        run: ruff check .
+      - name: Tests
+        run: pytest
+      - name: Run the full analysis
+        run: python -m ethml.run_all
+      - name: Compile the report
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: main.tex
+          working_directory: report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: report-and-outputs
+          path: |
+            report/main.pdf
+            report/figures/
+            outputs/
