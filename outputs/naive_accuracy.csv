@@ -1,0 +1,5 @@
+signal,accuracy
+Random forest,0.6307692307692307
+Always long,0.6153846153846154
+Always short,0.38461538461538464
+Repeat previous day's direction,0.4461538461538462

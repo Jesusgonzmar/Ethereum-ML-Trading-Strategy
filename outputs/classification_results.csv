@@ -1,0 +1,3 @@
+model,accuracy,auc,majority_baseline,true_down_pred_down,true_down_pred_up,true_up_pred_down,true_up_pred_up,share_predicted_up
+Random forest,0.6307692307692307,0.5754999999999999,0.6153846153846154,8,17,7,33,0.7692307692307693
+Neural network (MLP),0.5846153846153846,0.455,0.6153846153846154,0,25,2,38,0.9692307692307692

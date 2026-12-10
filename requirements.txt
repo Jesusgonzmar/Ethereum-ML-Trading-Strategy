@@ -1,0 +1,8 @@
+# Versions used to produce the published results. The reported figures depend on
+# the random-number streams of scikit-learn, so they are pinned.
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+matplotlib==3.11.2
+mplfinance==0.12.10b0
+ta==0.11.0

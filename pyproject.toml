@@ -1,0 +1,19 @@
+[project]
+name = "ethml"
+version = "1.0.0"
+description = "Machine-learning trading strategy on Ethereum: features, classifiers and a TP/SL backtest."
+requires-python = ">=3.11"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 130
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W"]
